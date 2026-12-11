@@ -2,7 +2,7 @@
 title: "Intermediate Representations of Pretrained Models for Efficient Multiple Instance Learning in Histopathological Images"
 collection: advising
 category: advisor
-type: "Master's Thesis (Magíster en Ciencias de la Computación)"
+type: "Master's Thesis (Magíster en Ciencias de la Ingeniería)"
 permalink: /advising/2026-09-25-lucas-vicuna
 venue: "Universidad Diego Portales, Facultad de Ingeniería y Ciencias"
 date: 2026-09-25
@@ -14,7 +14,7 @@ status: "In progress"
 
 **Spanish title:** Representaciones intermedias de modelos pre-entrenados para Multiple Instance Learning eficiente en imágenes histopatológicas  
 **Student:** Lucas Vicuña  
-**Degree:** Master's Thesis (Magíster en Ciencias de la Computación)  
+**Degree:** Master's Thesis (Magíster en Ciencias de la Ingeniería)  
 **My Role:** Primary Advisor (Profesor Guía)  
 **Institution:** Universidad Diego Portales, Facultad de Ingeniería y Ciencias  
 **Location:** Santiago, Chile  
